@@ -1,0 +1,508 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+
+		000000000000000000000023 /* SimHelperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000022 /* SimHelperApp.swift */; };
+		000000000000000000000025 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000024 /* AppDelegate.swift */; };
+		000000000000000000000027 /* Simulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000026 /* Simulator.swift */; };
+		000000000000000000000029 /* AndroidDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000028 /* AndroidDevice.swift */; };
+		00000000000000000000002B /* SimctlRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002A /* SimctlRunner.swift */; };
+		00000000000000000000002D /* ADBRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002C /* ADBRunner.swift */; };
+		00000000000000000000002F /* SimulatorManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002E /* SimulatorManager.swift */; };
+		000000000000000000000031 /* AndroidDeviceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000030 /* AndroidDeviceManager.swift */; };
+		000000000000000000000033 /* ActiveDeviceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000032 /* ActiveDeviceManager.swift */; };
+		000000000000000000000035 /* DeviceRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000034 /* DeviceRepository.swift */; };
+		000000000000000000000037 /* IOSDeviceRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000036 /* IOSDeviceRepository.swift */; };
+		000000000000000000000039 /* AndroidDeviceRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000038 /* AndroidDeviceRepository.swift */; };
+		00000000000000000000003B /* SimulatorWindowTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000003A /* SimulatorWindowTracker.swift */; };
+		00000000000000000000003D /* BezelOverlayManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000003C /* BezelOverlayManager.swift */; };
+		00000000000000000000003F /* ScreenRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000003E /* ScreenRecorder.swift */; };
+		000000000000000000000041 /* ScreenshotViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000040 /* ScreenshotViewModel.swift */; };
+		000000000000000000000043 /* DeepLinkViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000042 /* DeepLinkViewModel.swift */; };
+		000000000000000000000045 /* LocationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000044 /* LocationViewModel.swift */; };
+		000000000000000000000047 /* NetworkViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000046 /* NetworkViewModel.swift */; };
+		000000000000000000000049 /* NetworkThrottleViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000048 /* NetworkThrottleViewModel.swift */; };
+		00000000000000000000004B /* PushNotificationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000004A /* PushNotificationViewModel.swift */; };
+		00000000000000000000004D /* StatusBarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000004C /* StatusBarViewModel.swift */; };
+		00000000000000000000004F /* AndroidRecordingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000004E /* AndroidRecordingViewModel.swift */; };
+		000000000000000000000051 /* AppManagerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000050 /* AppManagerViewModel.swift */; };
+		000000000000000000000053 /* LanguageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000052 /* LanguageViewModel.swift */; };
+		000000000000000000000055 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000054 /* ContentView.swift */; };
+		000000000000000000000057 /* BezelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000056 /* BezelView.swift */; };
+		000000000000000000000059 /* SimulatorPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000058 /* SimulatorPickerView.swift */; };
+		00000000000000000000005B /* PushNotificationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000005A /* PushNotificationView.swift */; };
+		00000000000000000000005D /* LocationSimulatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000005C /* LocationSimulatorView.swift */; };
+		00000000000000000000005F /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000005E /* RecordingView.swift */; };
+		000000000000000000000061 /* NetworkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000060 /* NetworkView.swift */; };
+		000000000000000000000063 /* DeepLinkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000062 /* DeepLinkView.swift */; };
+		000000000000000000000065 /* StatusBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000064 /* StatusBarView.swift */; };
+		000000000000000000000067 /* ScreenshotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000066 /* ScreenshotView.swift */; };
+		000000000000000000000069 /* AppManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000068 /* AppManagerView.swift */; };
+		00000000000000000000006B /* LanguageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006A /* LanguageView.swift */; };
+		00000000000000000000006D /* NetworkThrottleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006C /* NetworkThrottleView.swift */; };
+		00000000000000000000006F /* GifRecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006E /* GifRecorderView.swift */; };
+		000000000000000000000071 /* AndroidRecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000070 /* AndroidRecordingView.swift */; };
+		000000000000000000000019 /* ScreenCaptureKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 000000000000000000000018 /* ScreenCaptureKit.framework */; };
+		00000000000000000000001B /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001A /* MapKit.framework */; };
+		00000000000000000000001D /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001C /* CoreLocation.framework */; };
+		00000000000000000000001F /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001E /* AVFoundation.framework */; };
+		000000000000000000000021 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 000000000000000000000020 /* Cocoa.framework */; };
+		000000000000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000016 /* Assets.xcassets */; };
+
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+
+		000000000000000000000003 /* SimHelper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SimHelper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000000015 /* SimHelper.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SimHelper.entitlements; sourceTree = "<group>"; };
+		000000000000000000000016 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000022 /* SimHelperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimHelperApp.swift; sourceTree = "<group>"; };
+		000000000000000000000024 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		000000000000000000000026 /* Simulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Simulator.swift; sourceTree = "<group>"; };
+		000000000000000000000028 /* AndroidDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidDevice.swift; sourceTree = "<group>"; };
+		00000000000000000000002A /* SimctlRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimctlRunner.swift; sourceTree = "<group>"; };
+		00000000000000000000002C /* ADBRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ADBRunner.swift; sourceTree = "<group>"; };
+		00000000000000000000002E /* SimulatorManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorManager.swift; sourceTree = "<group>"; };
+		000000000000000000000030 /* AndroidDeviceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidDeviceManager.swift; sourceTree = "<group>"; };
+		000000000000000000000032 /* ActiveDeviceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveDeviceManager.swift; sourceTree = "<group>"; };
+		000000000000000000000034 /* DeviceRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceRepository.swift; sourceTree = "<group>"; };
+		000000000000000000000036 /* IOSDeviceRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSDeviceRepository.swift; sourceTree = "<group>"; };
+		000000000000000000000038 /* AndroidDeviceRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidDeviceRepository.swift; sourceTree = "<group>"; };
+		00000000000000000000003A /* SimulatorWindowTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorWindowTracker.swift; sourceTree = "<group>"; };
+		00000000000000000000003C /* BezelOverlayManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BezelOverlayManager.swift; sourceTree = "<group>"; };
+		00000000000000000000003E /* ScreenRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenRecorder.swift; sourceTree = "<group>"; };
+		000000000000000000000040 /* ScreenshotViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotViewModel.swift; sourceTree = "<group>"; };
+		000000000000000000000042 /* DeepLinkViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepLinkViewModel.swift; sourceTree = "<group>"; };
+		000000000000000000000044 /* LocationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationViewModel.swift; sourceTree = "<group>"; };
+		000000000000000000000046 /* NetworkViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkViewModel.swift; sourceTree = "<group>"; };
+		000000000000000000000048 /* NetworkThrottleViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkThrottleViewModel.swift; sourceTree = "<group>"; };
+		00000000000000000000004A /* PushNotificationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushNotificationViewModel.swift; sourceTree = "<group>"; };
+		00000000000000000000004C /* StatusBarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarViewModel.swift; sourceTree = "<group>"; };
+		00000000000000000000004E /* AndroidRecordingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidRecordingViewModel.swift; sourceTree = "<group>"; };
+		000000000000000000000050 /* AppManagerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppManagerViewModel.swift; sourceTree = "<group>"; };
+		000000000000000000000052 /* LanguageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageViewModel.swift; sourceTree = "<group>"; };
+		000000000000000000000054 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		000000000000000000000056 /* BezelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BezelView.swift; sourceTree = "<group>"; };
+		000000000000000000000058 /* SimulatorPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorPickerView.swift; sourceTree = "<group>"; };
+		00000000000000000000005A /* PushNotificationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushNotificationView.swift; sourceTree = "<group>"; };
+		00000000000000000000005C /* LocationSimulatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationSimulatorView.swift; sourceTree = "<group>"; };
+		00000000000000000000005E /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
+		000000000000000000000060 /* NetworkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkView.swift; sourceTree = "<group>"; };
+		000000000000000000000062 /* DeepLinkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepLinkView.swift; sourceTree = "<group>"; };
+		000000000000000000000064 /* StatusBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarView.swift; sourceTree = "<group>"; };
+		000000000000000000000066 /* ScreenshotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotView.swift; sourceTree = "<group>"; };
+		000000000000000000000068 /* AppManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppManagerView.swift; sourceTree = "<group>"; };
+		00000000000000000000006A /* LanguageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageView.swift; sourceTree = "<group>"; };
+		00000000000000000000006C /* NetworkThrottleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkThrottleView.swift; sourceTree = "<group>"; };
+		00000000000000000000006E /* GifRecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GifRecorderView.swift; sourceTree = "<group>"; };
+		000000000000000000000070 /* AndroidRecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidRecordingView.swift; sourceTree = "<group>"; };
+		000000000000000000000018 /* ScreenCaptureKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ScreenCaptureKit.framework; path = System/Library/Frameworks/ScreenCaptureKit.framework; sourceTree = SDKROOT; };
+		00000000000000000000001A /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
+		00000000000000000000001C /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		00000000000000000000001E /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		000000000000000000000020 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+
+		00000000000000000000000C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000019 /* ScreenCaptureKit.framework in Frameworks */,
+				00000000000000000000001B /* MapKit.framework in Frameworks */,
+				00000000000000000000001D /* CoreLocation.framework in Frameworks */,
+				00000000000000000000001F /* AVFoundation.framework in Frameworks */,
+				000000000000000000000021 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+
+		000000000000000000000004 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000006 /* SimHelper */,
+				000000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000003 /* SimHelper.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000006 /* SimHelper */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000022 /* SimHelperApp.swift */,
+				000000000000000000000024 /* AppDelegate.swift */,
+				000000000000000000000007 /* Models */,
+				000000000000000000000008 /* Services */,
+				00000000000000000000000A /* ViewModels */,
+				000000000000000000000009 /* Views */,
+				000000000000000000000016 /* Assets.xcassets */,
+				000000000000000000000014 /* Info.plist */,
+				000000000000000000000015 /* SimHelper.entitlements */,
+			);
+			path = SimHelper;
+			sourceTree = "<group>";
+		};
+		000000000000000000000007 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000026 /* Simulator.swift */,
+				000000000000000000000028 /* AndroidDevice.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		000000000000000000000008 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000002A /* SimctlRunner.swift */,
+				00000000000000000000002C /* ADBRunner.swift */,
+				00000000000000000000002E /* SimulatorManager.swift */,
+				000000000000000000000030 /* AndroidDeviceManager.swift */,
+				000000000000000000000032 /* ActiveDeviceManager.swift */,
+				000000000000000000000034 /* DeviceRepository.swift */,
+				000000000000000000000036 /* IOSDeviceRepository.swift */,
+				000000000000000000000038 /* AndroidDeviceRepository.swift */,
+				00000000000000000000003A /* SimulatorWindowTracker.swift */,
+				00000000000000000000003C /* BezelOverlayManager.swift */,
+				00000000000000000000003E /* ScreenRecorder.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000A /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000040 /* ScreenshotViewModel.swift */,
+				000000000000000000000042 /* DeepLinkViewModel.swift */,
+				000000000000000000000044 /* LocationViewModel.swift */,
+				000000000000000000000046 /* NetworkViewModel.swift */,
+				000000000000000000000048 /* NetworkThrottleViewModel.swift */,
+				00000000000000000000004A /* PushNotificationViewModel.swift */,
+				00000000000000000000004C /* StatusBarViewModel.swift */,
+				00000000000000000000004E /* AndroidRecordingViewModel.swift */,
+				000000000000000000000050 /* AppManagerViewModel.swift */,
+				000000000000000000000052 /* LanguageViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		000000000000000000000009 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000054 /* ContentView.swift */,
+				000000000000000000000056 /* BezelView.swift */,
+				000000000000000000000058 /* SimulatorPickerView.swift */,
+				00000000000000000000005A /* PushNotificationView.swift */,
+				00000000000000000000005C /* LocationSimulatorView.swift */,
+				00000000000000000000005E /* RecordingView.swift */,
+				000000000000000000000060 /* NetworkView.swift */,
+				000000000000000000000062 /* DeepLinkView.swift */,
+				000000000000000000000064 /* StatusBarView.swift */,
+				000000000000000000000066 /* ScreenshotView.swift */,
+				000000000000000000000068 /* AppManagerView.swift */,
+				00000000000000000000006A /* LanguageView.swift */,
+				00000000000000000000006C /* NetworkThrottleView.swift */,
+				00000000000000000000006E /* GifRecorderView.swift */,
+				000000000000000000000070 /* AndroidRecordingView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+
+		000000000000000000000002 /* SimHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000012 /* Build configuration list for PBXNativeTarget "SimHelper" */;
+			buildPhases = (
+				00000000000000000000000B /* Sources */,
+				00000000000000000000000C /* Frameworks */,
+				00000000000000000000000D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SimHelper;
+			productName = SimHelper;
+			productReference = 000000000000000000000003 /* SimHelper.app */;
+			productType = "com.apple.product-type.application";
+		};
+
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					000000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000013 /* Build configuration list for PBXProject "SimHelper" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000004;
+			productRefGroup = 000000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000002 /* SimHelper */,
+			);
+		};
+
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+
+		00000000000000000000000D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000017 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+
+		00000000000000000000000B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000023 /* SimHelperApp.swift in Sources */,
+				000000000000000000000025 /* AppDelegate.swift in Sources */,
+				000000000000000000000027 /* Simulator.swift in Sources */,
+				000000000000000000000029 /* AndroidDevice.swift in Sources */,
+				00000000000000000000002B /* SimctlRunner.swift in Sources */,
+				00000000000000000000002D /* ADBRunner.swift in Sources */,
+				00000000000000000000002F /* SimulatorManager.swift in Sources */,
+				000000000000000000000031 /* AndroidDeviceManager.swift in Sources */,
+				000000000000000000000033 /* ActiveDeviceManager.swift in Sources */,
+				000000000000000000000035 /* DeviceRepository.swift in Sources */,
+				000000000000000000000037 /* IOSDeviceRepository.swift in Sources */,
+				000000000000000000000039 /* AndroidDeviceRepository.swift in Sources */,
+				00000000000000000000003B /* SimulatorWindowTracker.swift in Sources */,
+				00000000000000000000003D /* BezelOverlayManager.swift in Sources */,
+				00000000000000000000003F /* ScreenRecorder.swift in Sources */,
+				000000000000000000000041 /* ScreenshotViewModel.swift in Sources */,
+				000000000000000000000043 /* DeepLinkViewModel.swift in Sources */,
+				000000000000000000000045 /* LocationViewModel.swift in Sources */,
+				000000000000000000000047 /* NetworkViewModel.swift in Sources */,
+				000000000000000000000049 /* NetworkThrottleViewModel.swift in Sources */,
+				00000000000000000000004B /* PushNotificationViewModel.swift in Sources */,
+				00000000000000000000004D /* StatusBarViewModel.swift in Sources */,
+				00000000000000000000004F /* AndroidRecordingViewModel.swift in Sources */,
+				000000000000000000000051 /* AppManagerViewModel.swift in Sources */,
+				000000000000000000000053 /* LanguageViewModel.swift in Sources */,
+				000000000000000000000055 /* ContentView.swift in Sources */,
+				000000000000000000000057 /* BezelView.swift in Sources */,
+				000000000000000000000059 /* SimulatorPickerView.swift in Sources */,
+				00000000000000000000005B /* PushNotificationView.swift in Sources */,
+				00000000000000000000005D /* LocationSimulatorView.swift in Sources */,
+				00000000000000000000005F /* RecordingView.swift in Sources */,
+				000000000000000000000061 /* NetworkView.swift in Sources */,
+				000000000000000000000063 /* DeepLinkView.swift in Sources */,
+				000000000000000000000065 /* StatusBarView.swift in Sources */,
+				000000000000000000000067 /* ScreenshotView.swift in Sources */,
+				000000000000000000000069 /* AppManagerView.swift in Sources */,
+				00000000000000000000006B /* LanguageView.swift in Sources */,
+				00000000000000000000006D /* NetworkThrottleView.swift in Sources */,
+				00000000000000000000006F /* GifRecorderView.swift in Sources */,
+				000000000000000000000071 /* AndroidRecordingView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+
+		000000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		00000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SimHelper/SimHelper.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = SimHelper/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.simhelper.app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SimHelper/SimHelper.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = SimHelper/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.simhelper.app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+
+		000000000000000000000013 /* Build configuration list for PBXProject "SimHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000010 /* Debug */,
+				000000000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000012 /* Build configuration list for PBXNativeTarget "SimHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000E /* Debug */,
+				00000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}
