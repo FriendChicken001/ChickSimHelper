@@ -1,4 +1,5 @@
 Build/
+*.dmg
 *.xcuserstate
 xcuserdata/
 DerivedData/
