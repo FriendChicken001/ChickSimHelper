@@ -1,4 +1,4 @@
-# SimHelper
+# ChickSimHelper
 
 A native macOS menubar app for iOS Simulator and Android device control — inspired by RocketSim.
 

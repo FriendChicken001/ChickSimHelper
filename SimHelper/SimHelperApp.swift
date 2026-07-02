@@ -6,7 +6,7 @@ struct SimHelperApp: App {
     private let active = ActiveDeviceManager.shared
 
     var body: some Scene {
-        MenuBarExtra("SimHelper", systemImage: "iphone") {
+        MenuBarExtra("ChickSimHelper", systemImage: "iphone") {
             ContentView()
                 .environmentObject(active)
                 .environmentObject(active.ios)

@@ -25,9 +25,9 @@
 	<key>LSUIElement</key>
 	<true/>
 	<key>NSAccessibilityUsageDescription</key>
-	<string>SimHelper needs Accessibility access to detect Simulator window positions for bezel overlays.</string>
+	<string>ChickSimHelper needs Accessibility access to detect Simulator window positions for bezel overlays.</string>
 	<key>NSScreenCaptureDescription</key>
-	<string>SimHelper needs Screen Recording access to record the iOS Simulator.</string>
+	<string>ChickSimHelper needs Screen Recording access to record the iOS Simulator.</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
 </dict>
