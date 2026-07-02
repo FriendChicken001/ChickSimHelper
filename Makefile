@@ -7,7 +7,12 @@ TMP     := /tmp/chicksimhelper-dmg
 
 .PHONY: build dev release dmg clean
 
-# Debug build (fast iteration)
+# Build + launch (dev)
+run:
+	xcodebuild -project $(PROJECT) -scheme $(SCHEME) -configuration Debug build
+	@pkill -x $(SCHEME) 2>/dev/null; sleep 0.3; open "Build/Products/Debug/$(SCHEME).app"
+
+# Debug build only
 dev:
 	xcodebuild -project $(PROJECT) -scheme $(SCHEME) -configuration Debug build
 
