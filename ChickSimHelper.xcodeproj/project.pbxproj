@@ -59,9 +59,9 @@
 
 /* Begin PBXFileReference section */
 
-		000000000000000000000003 /* SimHelper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SimHelper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000003 /* ChickSimHelper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChickSimHelper.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		000000000000000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		000000000000000000000015 /* SimHelper.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SimHelper.entitlements; sourceTree = "<group>"; };
+		000000000000000000000015 /* ChickSimHelper.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ChickSimHelper.entitlements; sourceTree = "<group>"; };
 		000000000000000000000016 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		000000000000000000000022 /* SimHelperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimHelperApp.swift; sourceTree = "<group>"; };
 		000000000000000000000024 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -133,7 +133,7 @@
 		000000000000000000000004 = {
 			isa = PBXGroup;
 			children = (
-				000000000000000000000006 /* SimHelper */,
+				000000000000000000000006 /* ChickSimHelper */,
 				000000000000000000000005 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -141,12 +141,12 @@
 		000000000000000000000005 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				000000000000000000000003 /* SimHelper.app */,
+				000000000000000000000003 /* ChickSimHelper.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		000000000000000000000006 /* SimHelper */ = {
+		000000000000000000000006 /* ChickSimHelper */ = {
 			isa = PBXGroup;
 			children = (
 				000000000000000000000022 /* SimHelperApp.swift */,
@@ -157,9 +157,9 @@
 				000000000000000000000009 /* Views */,
 				000000000000000000000016 /* Assets.xcassets */,
 				000000000000000000000014 /* Info.plist */,
-				000000000000000000000015 /* SimHelper.entitlements */,
+				000000000000000000000015 /* ChickSimHelper.entitlements */,
 			);
-			path = SimHelper;
+			path = ChickSimHelper;
 			sourceTree = "<group>";
 		};
 		000000000000000000000007 /* Models */ = {
@@ -233,9 +233,9 @@
 
 /* Begin PBXNativeTarget section */
 
-		000000000000000000000002 /* SimHelper */ = {
+		000000000000000000000002 /* ChickSimHelper */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 000000000000000000000012 /* Build configuration list for PBXNativeTarget "SimHelper" */;
+			buildConfigurationList = 000000000000000000000012 /* Build configuration list for PBXNativeTarget "ChickSimHelper" */;
 			buildPhases = (
 				00000000000000000000000B /* Sources */,
 				00000000000000000000000C /* Frameworks */,
@@ -245,9 +245,9 @@
 			);
 			dependencies = (
 			);
-			name = SimHelper;
-			productName = SimHelper;
-			productReference = 000000000000000000000003 /* SimHelper.app */;
+			name = ChickSimHelper;
+			productName = ChickSimHelper;
+			productReference = 000000000000000000000003 /* ChickSimHelper.app */;
 			productType = "com.apple.product-type.application";
 		};
 
@@ -267,7 +267,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 000000000000000000000013 /* Build configuration list for PBXProject "SimHelper" */;
+			buildConfigurationList = 000000000000000000000013 /* Build configuration list for PBXProject "ChickSimHelper" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -280,7 +280,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				000000000000000000000002 /* SimHelper */,
+				000000000000000000000002 /* ChickSimHelper */,
 			);
 		};
 
@@ -442,12 +442,12 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = SimHelper/SimHelper.entitlements;
+				CODE_SIGN_ENTITLEMENTS = ChickSimHelper/ChickSimHelper.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_HARDENED_RUNTIME = YES;
-				INFOPLIST_FILE = SimHelper/Info.plist;
+				INFOPLIST_FILE = ChickSimHelper/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.chicksimhelper.app";
@@ -462,12 +462,12 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = SimHelper/SimHelper.entitlements;
+				CODE_SIGN_ENTITLEMENTS = ChickSimHelper/ChickSimHelper.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_HARDENED_RUNTIME = YES;
-				INFOPLIST_FILE = SimHelper/Info.plist;
+				INFOPLIST_FILE = ChickSimHelper/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.chicksimhelper.app";
@@ -482,7 +482,7 @@
 
 /* Begin XCConfigurationList section */
 
-		000000000000000000000013 /* Build configuration list for PBXProject "SimHelper" */ = {
+		000000000000000000000013 /* Build configuration list for PBXProject "ChickSimHelper" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				000000000000000000000010 /* Debug */,
@@ -491,7 +491,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		000000000000000000000012 /* Build configuration list for PBXNativeTarget "SimHelper" */ = {
+		000000000000000000000012 /* Build configuration list for PBXNativeTarget "ChickSimHelper" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				00000000000000000000000E /* Debug */,

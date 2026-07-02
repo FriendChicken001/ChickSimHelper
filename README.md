@@ -29,8 +29,8 @@ A native macOS menubar app for iOS Simulator and Android device control — insp
 
 ```bash
 python3 gen_pbxproj.py   # regenerate project file if needed
-xcodebuild -scheme SimHelper -configuration Debug build
-open Build/Products/Debug/SimHelper.app
+xcodebuild -scheme ChickSimHelper -configuration Debug build
+open Build/Products/Debug/ChickSimHelper.app
 ```
 
 ## Architecture
@@ -38,7 +38,7 @@ open Build/Products/Debug/SimHelper.app
 MVVM + DeviceRepository pattern for clean iOS/Android separation.
 
 ```
-SimHelper/
+ChickSimHelper/
 ├── Models/               # Simulator, AndroidDevice
 ├── Services/
 │   ├── SimctlRunner      # xcrun simctl wrapper
