@@ -1,35 +1,44 @@
 # CLAUDE.md
 
-## Build
+## Commands
 
 ```bash
-python3 gen_pbxproj.py   # must run after adding/removing Swift files
-xcodebuild -scheme ChickSimHelper -configuration Debug build
+make run      # build debug + kill old instance + launch (use this during dev)
+make dev      # build debug only
+make release  # build release + create ChickSimHelper-x.x.dmg
+make clean    # remove Build/ and *.dmg
 ```
 
-App output: `Build/Products/Debug/ChickSimHelper.app`
+If `project.pbxproj` is missing: `python3 gen_pbxproj.py` first.
 
-To launch: `pkill -x ChickSimHelper; open Build/Products/Debug/ChickSimHelper.app`
+App output: `Build/Products/Debug/ChickSimHelper.app`
 
 ## Project structure
 
 ```
 ChickSimHelper/
 ├── Models/          Simulator.swift, AndroidDevice.swift
-├── Services/        Runners, managers, DeviceRepository protocol + conformances
-├── ViewModels/      One ObservableObject ViewModel per feature
+├── Services/
+│   ├── SimctlRunner.swift, ADBRunner.swift          runners
+│   ├── SimulatorManager.swift                       iOS device list + state
+│   ├── AndroidDeviceManager.swift                   Android device list + state
+│   ├── ActiveDeviceManager.swift                    platform coordinator
+│   ├── DeviceRepository.swift                       protocol (OS boundary)
+│   ├── IOSDeviceRepository.swift                    SimulatorManager conformance
+│   └── AndroidDeviceRepository.swift                AndroidDeviceManager conformance
+├── ViewModels/      One @MainActor ObservableObject per feature
 └── Views/           SwiftUI views — read from ViewModel, call vm.action(repo:)
 ```
 
 ## Key rules
 
-**Never use SourceKit errors to judge compilation.** SourceKit reports cross-file type errors that don't exist at build time. Always run `xcodebuild` to verify.
+**Never use SourceKit errors to judge compilation.** SourceKit reports false cross-file errors. Always run `make dev` or `xcodebuild` to verify.
 
-**DeviceRepository is the OS boundary.** iOS-specific code goes in `IOSDeviceRepository.swift` (extension on `SimulatorManager`). Android-specific code goes in `AndroidDeviceRepository.swift` (extension on `AndroidDeviceManager`). Views and ViewModels never branch on platform to call different device APIs.
+**DeviceRepository is the OS boundary.** iOS-specific code goes only in `IOSDeviceRepository.swift`. Android-specific code goes only in `AndroidDeviceRepository.swift`. Views and ViewModels never branch on platform to call different device APIs directly.
 
-**Views get the active repo via `active.activeRepository`.** `ActiveDeviceManager` is the platform coordinator injected as `@EnvironmentObject`. Call `active.activeRepository` to get an `any DeviceRepository` for the selected platform.
+**Views get the active repo via `active.activeRepository`.** `ActiveDeviceManager` is the platform coordinator injected as `@EnvironmentObject`. It exposes `var activeRepository: any DeviceRepository` for the currently selected platform.
 
-**pbxproj is generated, not hand-edited.** When adding or removing Swift files, update `SOURCES` in `gen_pbxproj.py` and re-run it. File must be at the correct path under `ChickSimHelper/Models/`, `ChickSimHelper/Services/`, `ChickSimHelper/ViewModels/`, or `ChickSimHelper/Views/`.
+**pbxproj is generated, not hand-edited.** When adding or removing Swift files, update `SOURCES` in `gen_pbxproj.py` and re-run it. Files must live under `ChickSimHelper/Models/`, `ChickSimHelper/Services/`, `ChickSimHelper/ViewModels/`, or `ChickSimHelper/Views/`.
 
 **Non-sandboxed app** — required for `xcrun simctl` and `adb` subprocess calls. Do not enable sandbox.
 
@@ -37,15 +46,16 @@ ChickSimHelper/
 
 ## Adding a new feature
 
-1. Add a ViewModel to `ChickSimHelper/ViewModels/FeatureViewModel.swift`
-2. Add a View to `ChickSimHelper/Views/FeatureView.swift`
-3. Add the feature to `allFeatures` in `ContentView.swift` with `supportedPlatforms`
-4. Add a `case "feature":` in `ContentView.destination(for:)`
-5. If the feature needs a new device operation, add it to `DeviceRepository` protocol with a default `throw DeviceError.notSupported(...)` implementation, then implement it in `IOSDeviceRepository.swift` and/or `AndroidDeviceRepository.swift`
-6. Register both new files in `gen_pbxproj.py` SOURCES and re-run
+1. Add `ChickSimHelper/ViewModels/FeatureViewModel.swift` (`@MainActor final class`)
+2. Add `ChickSimHelper/Views/FeatureView.swift`
+3. Add entry to `allFeatures` in `ContentView.swift` with `supportedPlatforms`
+4. Add `case "feature":` in `ContentView.destination(for:)`
+5. If it needs a new device operation: add to `DeviceRepository` protocol with a default `throw DeviceError.notSupported(...)`, then implement in `IOSDeviceRepository.swift` and/or `AndroidDeviceRepository.swift`
+6. Register both new files in `gen_pbxproj.py` SOURCES and run `python3 gen_pbxproj.py`
+7. Run `make run` to verify build and test
 
 ## Warning banners
 
 - Orange warning: emulator-only features on physical Android → check `active.isAndroidPhysical`
-- Orange info: Android push/language differences
+- Orange info: Android push / language open-settings behaviour
 - Blue info: opens device settings instead of direct change
