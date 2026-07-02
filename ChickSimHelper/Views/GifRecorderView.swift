@@ -54,7 +54,7 @@ final class GifCaptureEngine: NSObject, ObservableObject {
 
     private func saveGIF() async {
         let dest = FileManager.default.urls(for: .desktopDirectory, in: .userDomainMask)[0]
-            .appendingPathComponent("SimHelper_\(Int(Date().timeIntervalSince1970)).gif")
+            .appendingPathComponent("ChickSimHelper_\(Int(Date().timeIntervalSince1970)).gif")
         guard let gifDest = CGImageDestinationCreateWithURL(
             dest as CFURL, UTType.gif.identifier as CFString, frames.count, nil
         ) else { errorMsg = "Failed to create GIF"; return }

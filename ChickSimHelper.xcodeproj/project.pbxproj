@@ -8,7 +8,7 @@
 
 /* Begin PBXBuildFile section */
 
-		000000000000000000000023 /* SimHelperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000022 /* SimHelperApp.swift */; };
+		000000000000000000000023 /* ChickSimHelperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000022 /* ChickSimHelperApp.swift */; };
 		000000000000000000000025 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000024 /* AppDelegate.swift */; };
 		000000000000000000000027 /* Simulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000026 /* Simulator.swift */; };
 		000000000000000000000029 /* AndroidDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000028 /* AndroidDevice.swift */; };
@@ -63,7 +63,7 @@
 		000000000000000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		000000000000000000000015 /* ChickSimHelper.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ChickSimHelper.entitlements; sourceTree = "<group>"; };
 		000000000000000000000016 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		000000000000000000000022 /* SimHelperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimHelperApp.swift; sourceTree = "<group>"; };
+		000000000000000000000022 /* ChickSimHelperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChickSimHelperApp.swift; sourceTree = "<group>"; };
 		000000000000000000000024 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		000000000000000000000026 /* Simulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Simulator.swift; sourceTree = "<group>"; };
 		000000000000000000000028 /* AndroidDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidDevice.swift; sourceTree = "<group>"; };
@@ -149,7 +149,7 @@
 		000000000000000000000006 /* ChickSimHelper */ = {
 			isa = PBXGroup;
 			children = (
-				000000000000000000000022 /* SimHelperApp.swift */,
+				000000000000000000000022 /* ChickSimHelperApp.swift */,
 				000000000000000000000024 /* AppDelegate.swift */,
 				000000000000000000000007 /* Models */,
 				000000000000000000000008 /* Services */,
@@ -305,7 +305,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				000000000000000000000023 /* SimHelperApp.swift in Sources */,
+				000000000000000000000023 /* ChickSimHelperApp.swift in Sources */,
 				000000000000000000000025 /* AppDelegate.swift in Sources */,
 				000000000000000000000027 /* Simulator.swift in Sources */,
 				000000000000000000000029 /* AndroidDevice.swift in Sources */,

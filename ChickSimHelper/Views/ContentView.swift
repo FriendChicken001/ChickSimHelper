@@ -56,7 +56,7 @@ private var visibleFeatures: [Feature] {
                 Button(role: .destructive) {
                     NSApplication.shared.terminate(nil)
                 } label: {
-                    Label("Quit SimHelper", systemImage: "power")
+                    Label("Quit ChickSimHelper", systemImage: "power")
                         .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.plain)

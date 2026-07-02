@@ -14,7 +14,7 @@ extension SimulatorManager: DeviceRepository {
     func screenshot() async throws -> URL {
         guard let sim = selectedSimulator else { throw AppError.noSimulatorSelected }
         let dest = FileManager.default.urls(for: .desktopDirectory, in: .userDomainMask)[0]
-            .appendingPathComponent("SimHelper_\(Int(Date().timeIntervalSince1970)).png")
+            .appendingPathComponent("ChickSimHelper_\(Int(Date().timeIntervalSince1970)).png")
         _ = try await SimctlRunner.run(["io", sim.udid, "screenshot", dest.path])
         return dest
     }

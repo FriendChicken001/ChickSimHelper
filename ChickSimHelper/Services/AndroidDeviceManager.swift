@@ -68,7 +68,7 @@ private init() {}
         guard let s = udid else { throw AppError.noSimulatorSelected }
         let remote = "/sdcard/simhelper_screen.png"
         let local  = FileManager.default.urls(for: .desktopDirectory, in: .userDomainMask)[0]
-            .appendingPathComponent("SimHelper_\(Int(Date().timeIntervalSince1970)).png")
+            .appendingPathComponent("ChickSimHelper_\(Int(Date().timeIntervalSince1970)).png")
         _ = try await ADBRunner.run(["shell", "screencap", "-p", remote], serial: s)
         _ = try await ADBRunner.run(["pull", remote, local.path], serial: s)
         _ = try? await ADBRunner.run(["shell", "rm", remote], serial: s)

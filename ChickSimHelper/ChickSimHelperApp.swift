@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct SimHelperApp: App {
+struct ChickSimHelperApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
     private let active = ActiveDeviceManager.shared
 

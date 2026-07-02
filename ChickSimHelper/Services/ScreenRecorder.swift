@@ -33,7 +33,7 @@ final class ScreenRecorder: NSObject, ObservableObject {
             cfg.captureResolution    = .best
 
             let dest = FileManager.default.urls(for: .desktopDirectory, in: .userDomainMask)[0]
-                .appendingPathComponent("SimHelper_\(Int(Date().timeIntervalSince1970)).mp4")
+                .appendingPathComponent("ChickSimHelper_\(Int(Date().timeIntervalSince1970)).mp4")
 
             try setupWriter(url: dest, width: cfg.width, height: cfg.height)
 
