@@ -27,6 +27,34 @@ struct PushNotificationView: View {
 
                 if active.platform == .ios {
                     VStack(alignment: .leading, spacing: 4) {
+                        HStack {
+                            Text("Custom Data").font(.caption).foregroundStyle(.secondary)
+                            Spacer()
+                            Button {
+                                vm.customFields.append(CustomDataField())
+                            } label: {
+                                Label("Add", systemImage: "plus.circle")
+                            }
+                            .font(.caption)
+                            .buttonStyle(.plain)
+                        }
+                        ForEach($vm.customFields) { $field in
+                            HStack {
+                                TextField("key", text: $field.key).textFieldStyle(.roundedBorder)
+                                TextField("value", text: $field.value).textFieldStyle(.roundedBorder)
+                                Button {
+                                    vm.customFields.removeAll { $0.id == field.id }
+                                } label: {
+                                    Image(systemName: "minus.circle").foregroundStyle(.red)
+                                }
+                                .buttonStyle(.plain)
+                            }
+                        }
+                    }
+                }
+
+                if active.platform == .ios {
+                    VStack(alignment: .leading, spacing: 4) {
                         Text("Payload").font(.caption).foregroundStyle(.secondary)
                         ScrollView {
                             Text(vm.payload)
