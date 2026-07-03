@@ -11,8 +11,10 @@ final class PushNotificationViewModel: ObservableObject {
 
     var payload: String {
         var aps: [String: Any] = [:]
-        if !title.isEmpty  { aps["title"] = title }
-        if !body_.isEmpty  { aps["body"]  = body_ }
+        var alert: [String: Any] = [:]
+        if !title.isEmpty  { alert["title"] = title }
+        if !body_.isEmpty  { alert["body"]  = body_ }
+        if !alert.isEmpty  { aps["alert"] = alert }
         if let b = Int(badge) { aps["badge"] = b }
         let top: [String: Any] = ["aps": aps, "Simulator Target Bundle": bundleId]
         guard let data = try? JSONSerialization.data(withJSONObject: top, options: .prettyPrinted),
